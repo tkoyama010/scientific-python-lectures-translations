@@ -19,7 +19,7 @@ repos:
   - hooks:
       - id: check-github-workflows
     repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
   - hooks:
       - additional_dependencies: [prettier@4.0.0-alpha.8]
         entry: prettier --write --ignore-unknown
